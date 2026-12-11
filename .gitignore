@@ -1,4 +1,4 @@
-﻿# 构建产物
+# 构建产物
 BtBeam.exe
 *.exe
 *.pdb
@@ -18,6 +18,18 @@ btbeam.log
 
 # 完整实现（半开源：仓库只放删减版 BtBeam.cs）
 BtBeam.cs.full
+
+# 私有部署与凭据（不对外）
+/push_ws*.py
+/deploy-workshop.*
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+btbeam-rc.ini
 
 # 远程控制工具（不对外）
 peer/
